@@ -91,6 +91,20 @@ section main.wrapper > div.page {
   min-height: 700px;
 }
 
+html {
+  --book-header-offset: 5rem;
+  scroll-behavior: smooth;
+}
+
+main.wrapper > div[id] {
+  scroll-margin-top: var(--book-header-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
 footer {
   border-top: 1px solid var(--border-color);
   height: 250px;
