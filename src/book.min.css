@@ -97,6 +97,7 @@ section main.wrapper {
 }
 section main.wrapper > div {
   outline: solid 1px red;
+  padding-block: 4rem;
 }
 section main.wrapper > div.home {
   height: 100vh;
