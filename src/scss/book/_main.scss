@@ -46,6 +46,9 @@ section {
       }
 
       &.page {
+        padding-block: 0;
+        scroll-margin-top: calc(4rem + 1px);
+
         div {
           &.title {
             margin-top: 1.5rem;

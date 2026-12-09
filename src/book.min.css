@@ -122,6 +122,10 @@ section main.wrapper > div.home {
   min-height: calc(100vh - var(--book-header-offset, 5rem));
   padding-block: 0;
 }
+section main.wrapper > div.page {
+  padding-block: 0;
+  scroll-margin-top: calc(4rem + 1px);
+}
 section main.wrapper > div.page div.title {
   margin-top: 1.5rem;
   margin-bottom: 6rem;
@@ -217,9 +221,9 @@ div.home > div.text > span {
 }
 div.home > div.text h3 {
   margin: 0;
-  font-size: 2rem;
+  font-size: var(--home-heading-font-size);
   font-weight: 700;
-  line-height: 3rem;
+  line-height: 1.3;
   color: var(--header-color);
 }
 div.home > div.text strong {
@@ -263,24 +267,26 @@ div.home > div.image {
 }
 div.home > div.image img {
   display: block;
-  width: min(100%, var(--home-image-width, 300px));
+  width: min(100%, var(--home-image-width));
   height: auto;
 }
 
 div.content {
   display: flex;
-  justify-content: space-between;
+  flex-direction: var(--about-flex-direction, row);
+  justify-content: var(--about-flex-justify-content);
+  align-items: var(--about-align-items, stretch);
   gap: 50px;
 }
 div.introduce {
-  width: 50%;
+  width: var(--introduce-width);
 }
 div.introduce div.card {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  margin-left: 4rem;
+  margin-left: var(--introduce-card-margin-left);
   padding: 1.5rem 1.25rem 4rem;
   background-color: var(--white-color);
   border-radius: 20px;
