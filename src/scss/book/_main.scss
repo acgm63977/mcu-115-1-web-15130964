@@ -18,37 +18,22 @@ section {
     }
   }
 
-  .icon {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.5);
-  }
-
   main.wrapper {
-    box-sizing: border-box;
-    width: 100%;
     max-width: 90vw;
     margin: 0 auto;
     padding-left: var(--container-padding-left);
     padding-right: var(--container-padding-right);
 
     > div {
-      padding-block: 4rem;
+      &[id] {
+        scroll-margin-top: var(--book-header-offset);
+      }
 
       &.home {
         height: 100vh;
-        min-height: calc(100vh - var(--book-header-offset, 5rem));
-        padding-block: 0;
       }
 
       &.page {
-        padding-block: 0;
-        scroll-margin-top: calc(4rem + 1px);
-
         div {
           &.title {
             margin-top: 1.5rem;
